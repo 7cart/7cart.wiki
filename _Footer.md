@@ -1,2 +1,2 @@
-- Docker Engine release: 1.10.0+
+- Docker Engine: 1.10.0+
 - Docker Compose 1.6.0+
