@@ -25,4 +25,4 @@ services:
   .....
       depends_on:
       - fix-postgres-permissions
-      ```
+```
