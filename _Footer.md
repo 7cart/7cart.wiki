@@ -1,2 +1,0 @@
-- Docker Engine: 1.10.0+
-- Docker Compose 1.6.0+
