@@ -1,6 +1,4 @@
-## Troubleshooting
-
-Problem #1: `EACCES: permission denied, mkdir '/bitnami/mariadb'`
+Problem: `EACCES: permission denied, mkdir '/bitnami/mariadb'`
 
 The solution was found [here](https://github.com/bitnami/bitnami-docker-mariadb/issues/136#issuecomment-354644226) and worked in an Arch-linux system:
 
