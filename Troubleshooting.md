@@ -2,7 +2,7 @@ Problem: `EACCES: permission denied, mkdir '/bitnami/mariadb'`
 
 The solution was found [here](https://github.com/bitnami/bitnami-docker-mariadb/issues/136#issuecomment-354644226) and worked in an Arch-linux system:
 
-1. Open `7cart/docker-compose.yml` file 
+1. Open `7cart/docker/docker-compose.yml` file 
 2. Insert `fix-postgres-permissions` block like this:
 ```
 version: '2'
