@@ -4,7 +4,7 @@
 * attribute (read as "product feature" or "product characteristic", e.g. "all wheel drive","color") is a standalone entity in database that nodes reference to as Many-to-Many;
 * attribute_value (read as "product characteristic value" or "product metric value", e.g. "gray") is a standalone entity in database that nodes reference to as Many-to-Many, and references attributes as Many-to-One.
 
-At creation a node is empty and doesn't reference anything, that is, it doesn't have any attributes, categories or attribute values. To add, those shall be independantly created in the corresponding menus.
+At creation a node is empty and doesn't reference anything, that is, it doesn't have any attributes, categories or attribute values. To add, those shall be independantly created.
 For example, you want to create product item "Mersedes S500" in category "Cars", of black color and with "all wheel drive" feature. You could achieve it like this:
 * create a new category "Cars"
 * create a new attribute "color"
@@ -12,20 +12,25 @@ For example, you want to create product item "Mersedes S500" in category "Cars",
 * create a new attribute "all wheel drive"
 * create a new node "Mersedes S500"
 
+The entities are created in their corresponding menus in the admin page:
+`http://[localhost or your IP adress]:8000/admin/`
 
+Attributes can take
+* arbitrary value,
+* set of arbitrary values,
+* predefined value or 
+* set of predefined values.
+So if you need to create a t-shirt that has both gray and black, when creating "color" attribute set it to keep a set of predefined values. Than, in node creation or edition dialog "color" input will allow to select multiple values.
 
-
- you have to create all 4 mentioned entities independently via the admin page. Navigate to http://[localhost or your web domain]:8000/admin/
-
-
-
-
-
-
+Attributes are constrained to several data types to choose from:
+* number (or integer e.g. -1,0,1,2,3)
+* floating point number
+* text
 
 
 7cart has a built in node filtering feature. This feature shows attributes filters for nodes in a certain category.
 Filters of attributes that do not appear in any node in a given category are not shown.
+Both attribute's data type and input type predefine how it will appear in the side filter.
 There two filter types available: selective and range.
 picture1
 Selective filter is shown for an attribute of selective input type (i.e. with predefined values).
