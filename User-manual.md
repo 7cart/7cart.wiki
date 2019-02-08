@@ -29,11 +29,11 @@ Attributes can take several data types to choose from:
 * text
 
 
-**Filter**
+### Sidebare filter
 
 7cart has a built in node filtering feature. This feature shows attributes filters for nodes in a certain category.
 Filters of attributes that do not appear in any node in a given category are not shown.
-Both attribute's data type and input type predefine how it will appear in the side bar filter.
+Both attribute's data type and input type predefine how it will appear in the sidebar filter.
 There two filter types available: selective and range.
 picture1
 Selective filter is shown for an attribute of selective input type (i.e. with predefined values).
