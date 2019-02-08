@@ -20,7 +20,9 @@ Attributes imply a certain way they can accept and store value(s):
 * arbitrary value (like a text)
 * set of arbitrary values
 * predefined value 
-* set of predefined values.
+* set of predefined values
+
+
 So if you need to create a t-shirt that has both gray and black, when creating "color" attribute, set that to keep a set of predefined values. Than, in node creation or edition dialog "color" input will allow you to select multiple values (colors).
 
 Attributes determine the following data types for their values:
