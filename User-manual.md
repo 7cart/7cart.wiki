@@ -25,7 +25,7 @@ Attributes imply a certain way they can accept and store value(s):
 
 So if you need to create a t-shirt that has both gray and black, when creating "color" attribute, set that to keep a set of predefined values. Than, in node creation or edition dialog "color" input will allow you to select multiple values (colors).
 
-Attributes determine the following data types for their values:
+Attributes determine on of the following data types for their values:
 * number (or integer e.g. -1,0,1,2,3)
 * floating point number
 * text
@@ -33,9 +33,11 @@ Attributes determine the following data types for their values:
 
 ### Sidebare filter
 
-7cart has a built in node filtering feature. This feature shows attributes filters for nodes in a certain category.
+7cart has a built in node filtering feature. This feature shows attributes filters for nodes in a certain category and does the filtering.
+
 Filters of attributes that do not appear in any node in a given category are not shown.
 Both attribute's data type and input type predefine how it will appear in the sidebar filter.
+
 There two filter types available: selective and range.
 picture1
 Selective filter is shown for an attribute of selective input type (i.e. with predefined values).
