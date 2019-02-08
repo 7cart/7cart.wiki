@@ -9,8 +9,8 @@ For example, you want to create product item "Mersedes S500" in category "Cars",
 * create a new category "Cars"
 * create a new attribute "color"
 * create a new attribute value "black" of attribute "color"
-* create a new attribute "all wheel drive"
-* create a new node "Mersedes S500"
+* create a new attribute "features"
+* create a new node with name "Mersedes S500", category set to "Cars", color set to "black", and "features" filled with "all wheel drive"
 
 The entities are created in their corresponding menus in the admin page:
 
