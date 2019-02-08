@@ -6,11 +6,11 @@
 
 At creation a node is empty and doesn't reference anything, that is, it doesn't have any attributes, categories or attribute values. To add, those shall be independantly created.
 For example, you want to create product item "Mersedes S500" in category "Cars", of black color and with "all wheel drive" feature. You could achieve it like this:
-* create a new category "Cars"
-* create a new attribute "color"
-* create a new attribute value "black" of attribute "color"
-* create a new attribute "features"
-* create a new node with name "Mersedes S500", category set to "Cars", color set to "black", and "features" filled with "all wheel drive"
+1. create a new category "Cars"
+2. create a new attribute "color"
+3. create a new attribute value "black" of attribute "color"
+4. create a new attribute "features"
+5. create a new node with name "Mersedes S500", category set to "Cars", color set to "black", and "features" filled with "all wheel drive"
 
 The entities are created in their corresponding menus in the admin page:
 
