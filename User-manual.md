@@ -16,14 +16,14 @@ The entities are created in their corresponding menus in the admin page:
 
 `http://[localhost or your IP adress]:8000/admin/`
 
-Attributes can take
-* arbitrary value,
-* set of arbitrary values,
-* predefined value or 
+Attributes imply a certain way they can accept and store value(s):
+* arbitrary value (like a text)
+* set of arbitrary values
+* predefined value 
 * set of predefined values.
-So if you need to create a t-shirt that has both gray and black, when creating "color" attribute set it to keep a set of predefined values. Than, in node creation or edition dialog "color" input will allow to select multiple values.
+So if you need to create a t-shirt that has both gray and black, when creating "color" attribute, set that to keep a set of predefined values. Than, in node creation or edition dialog "color" input will allow you to select multiple values (colors).
 
-Attributes can take several data types to choose from:
+Attributes determine the following data types for their values:
 * number (or integer e.g. -1,0,1,2,3)
 * floating point number
 * text
