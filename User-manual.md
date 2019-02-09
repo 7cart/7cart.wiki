@@ -2,7 +2,7 @@
 * node (read as "product item", e.g. "Mersedes S500", "Military gray t-shirt") is an entity in database that makes up a list of products or whatever for users to view on site;
 * category (e.g. cars, clothing) is a standalone entity in database that nodes reference to as Many-to-Many; 
 * attribute (read as "product feature" or "product characteristic", e.g. "all wheel drive","color") is a standalone entity in database that nodes reference to as Many-to-Many;
-* attribute_value (read as "product characteristic value" or "product metric value", e.g. "gray") is a standalone entity in database that nodes reference to as Many-to-Many, and references attributes as Many-to-One.
+* attribute_value (read as "product characteristic value" or "product metric value", e.g. "gray") is a standalone entity in database that nodes reference to as Many-to-Many, and references attributes as Many-to-One. This is a predefined value of a certain attribute.
 
 At creation a node is empty and doesn't reference anything, that is, it doesn't have any attributes, categories or attribute values. To add, those shall be created first.
 For example, you want to create product item "Mersedes S500" in category "Cars", of black color and with "all wheel drive" feature. You could achieve it like this:
@@ -18,13 +18,15 @@ So a node gets an attribute when it is assigned the attribute value.
 The entities are created in their corresponding menus in the admin page 
 `http://127.0.0.1:8000/admin/`
 
+An attribute value can be a datum or a reference to a certain attribute_value (predefined value).
+An attribute_value can keep a single value or an array of values.
 /////Attribute predefines a certain way an attribute_value accepts and stores value(s):
 * random value (like a text)
 * set of random values
 * predefined value 
 * set of predefined values
 
-So if you need to create a t-shirt with gray and black, when creating the "color" attribute, set that to accept a set of predefined values. Then, at node creation or edition, the "color" input will allow you to select multiple values (colors).
+So if you need to create a gray with black t-shirt, when creating the "color" attribute, set that to accept a **set of** predefined values. Then, at node creation or edition, the "color" input will allow you to select multiple values (colors).
 
 If you need the Mersedes have several unique features, set the "features" attribute to accept a set of **random** values. Then, at node creation or edition, it will be possible to fill in multiple values for the "features" attribute.
 
