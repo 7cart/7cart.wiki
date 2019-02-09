@@ -34,10 +34,9 @@ An attribute can be either active or not. An active attribute may show up in the
 
 ### Sidebare filter
 
-7cart has a built in node filtering feature. This feature shows attributes filters for nodes in a certain category and does the filtering.
-
-Filters of attributes that do not appear in any node in a given category are not shown.
-Both attribute's data type and input type predefine how it will appear in the sidebar filter.
+7cart has a built in node filtering feature. Filtering is done by node attributes for nodes in a certain category. It means:
+* filters imply search within current category (e.g. if you're in "Cars" category, only cars are filtered)
+* filters shown only for those attributes, that are found in nodes of current category (i.e. only filters that may return something. E.g. if "mileage" attribute exists, but non of the cars have specified value for it, user will not see the "mileage" filter)
 
 There two filter types available: checkbox and range.
 picture1
