@@ -44,8 +44,15 @@ Checkbox filter is shown for an attribute with predefined values.
 picture2
 Range filter is shown for an attribute with random values of numerical type.
 No filter is shown for an attribute with random values of textual type.
-............................................
+
+Each filter works independently, BUT when multiple filters applied they narrow down the search (that is the output will satisfy all the applied filters: filter_1 AND filter_2 AND... filter_n).
+For example, if in "t-shirts" category you mark "gray" and "cotton", only gray cotton t-shirts will be shown.
+
+When multiple options are selected in one filter, the search will be widened (that is the output will satisfy any of the options: option_1 OR option_2 OR... option_n).
+For example, if in "color" category you mark "gray" and "black", gray and black t-shirts will be shown.
 
 
+NOT IMPLEMENTED (but we encourage you!)
+When multiple options are selected in one filter, the search MAY be narrowed, that is the output would satisfy all of the options: option_1 AND option_2 AND... option_n)
+For example, if in "color" category you mark "gray" and "black", gray WITH black t-shirts will be shown.
 
-To see filters in action do the following: 
