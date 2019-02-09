@@ -22,14 +22,16 @@ Attributes imply a certain way they can accept and store value(s):
 * predefined value 
 * set of predefined values
 
-So if you need to create a t-shirt that has both gray and black, when creating "color" attribute, set that to keep a set of predefined values. Than, at node creation or edition "color" input will allow you to select multiple values (colors).
-To let our Mersedes to have several extra features set the "features" attribute to accept a set of **random** values.Than, at node creation or edition will be possible to add multiple input fields for just the "features" attribute. Put each of the extra features into a separate input field.
+So if you need to create a t-shirt that has both gray and black, when creating "color" attribute, set that to keep a set of predefined values. Then, at node creation or edition "color" input will allow you to select multiple values (colors).
 
-Attributes determine on of the following data types for their values:
+If you need the Mersedes have several unique features, set the "features" attribute to accept a set of **random** values. Then, at node creation or edition, it will be possible to fill in multiple values for the "features" attribute.
+
+Attributes predefine one of the following data types for their values:
 * number (or integer e.g. -1,0,1,2,3)
 * floating point number
 * text
 
+An attribute can be either active or not. An active attribute may show up in the sidebar filter (e.g. may be filtered by). Other attributes do not show up in the filter, though present in node views.
 
 ### Sidebare filter
 
