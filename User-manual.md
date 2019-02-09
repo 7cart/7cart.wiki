@@ -41,10 +41,10 @@ An attribute can be either active or not. An active attribute may show up in the
 * filters imply search within current category (e.g. if you're in "Cars" category, only cars are filtered)
 * filters shown only for those attributes, that are found in nodes of current category (i.e. only filters that may return something. E.g. if "mileage" attribute exists, but non of the cars have specified value for it, user will not see the "mileage" filter)
 
-There two filter types available: checkbox and range.
-picture1
+A filter may allow to select attribute_value(s) or set a numerical range.
+![Checkbox filter](https://user-images.githubusercontent.com/3994818/52525662-bf32f000-2cb5-11e9-89e5-cdd6308d2a31.png)
 Checkbox filter is shown for an attribute with predefined values.
-picture2
+![Range filter](https://user-images.githubusercontent.com/3994818/52525744-d9210280-2cb6-11e9-8061-acc827f8f069.png)
 Range filter is shown for an attribute with random values of numerical type.
 No filter is shown for an attribute with random values of textual type.
 
