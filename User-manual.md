@@ -12,8 +12,7 @@ For example, you want to create product item "Mersedes S500" in category "Cars",
 4. create a new attribute "features"
 5. create a new node with name "Mersedes S500", category set to "Cars", color set to "black", and "features" filled with "all wheel drive"
 
-The entities are created in their corresponding menus in the admin page:
-
+The entities are created in their corresponding menus in the admin page 
 `http://127.0.0.1:8000/admin/`
 
 Attributes imply a certain way they can accept and store value(s):
@@ -22,7 +21,7 @@ Attributes imply a certain way they can accept and store value(s):
 * predefined value 
 * set of predefined values
 
-So if you need to create a t-shirt that has both gray and black, when creating "color" attribute, set that to keep a set of predefined values. Then, at node creation or edition "color" input will allow you to select multiple values (colors).
+So if you need to create a t-shirt with gray and black, when creating the "color" attribute, set that to accept a set of predefined values. Then, at node creation or edition, the "color" input will allow you to select multiple values (colors).
 
 If you need the Mersedes have several unique features, set the "features" attribute to accept a set of **random** values. Then, at node creation or edition, it will be possible to fill in multiple values for the "features" attribute.
 
@@ -40,11 +39,14 @@ An attribute can be either active or not. An active attribute may show up in the
 Filters of attributes that do not appear in any node in a given category are not shown.
 Both attribute's data type and input type predefine how it will appear in the sidebar filter.
 
-There two filter types available: selective and range.
+There two filter types available: checkbox and range.
 picture1
-Selective filter is shown for an attribute of selective input type (i.e. with predefined values).
+Checkbox filter is shown for an attribute with predefined values.
 picture2
-Range filter is shown for an attribute of textual input type, numerical data type (i.e. with manually entered numerical values)
+Range filter is shown for an attribute with random values of numerical type.
+No filter is shown for an attribute with random values of textual type.
 ............................................
+
+
 
 To see filters in action do the following: 
