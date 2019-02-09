@@ -4,18 +4,21 @@
 * attribute (read as "product feature" or "product characteristic", e.g. "all wheel drive","color") is a standalone entity in database that nodes reference to as Many-to-Many;
 * attribute_value (read as "product characteristic value" or "product metric value", e.g. "gray") is a standalone entity in database that nodes reference to as Many-to-Many, and references attributes as Many-to-One.
 
-At creation a node is empty and doesn't reference anything, that is, it doesn't have any attributes, categories or attribute values. To add, those shall be independantly created.
+At creation a node is empty and doesn't reference anything, that is, it doesn't have any attributes, categories or attribute values. To add, those shall be created first.
 For example, you want to create product item "Mersedes S500" in category "Cars", of black color and with "all wheel drive" feature. You could achieve it like this:
+
 1. create a new category "Cars"
 2. create a new attribute "color"
 3. create a new attribute value "black" of attribute "color"
 4. create a new attribute "features"
-5. create a new node with name "Mersedes S500", category set to "Cars", color set to "black", and "features" filled with "all wheel drive"
+5. create a new node with name "Mersedes S500", set category to "Cars", set color to "black", and fill "features" with "all wheel drive"
+
+So a node gets an attribute when it is assigned the attribute value.
 
 The entities are created in their corresponding menus in the admin page 
 `http://127.0.0.1:8000/admin/`
 
-Attributes imply a certain way they can accept and store value(s):
+/////Attribute predefines a certain way an attribute_value accepts and stores value(s):
 * random value (like a text)
 * set of random values
 * predefined value 
@@ -25,7 +28,7 @@ So if you need to create a t-shirt with gray and black, when creating the "color
 
 If you need the Mersedes have several unique features, set the "features" attribute to accept a set of **random** values. Then, at node creation or edition, it will be possible to fill in multiple values for the "features" attribute.
 
-Attributes predefine one of the following data types for their values:
+Attribute predefines a data type for its attribute_values:
 * number (or integer e.g. -1,0,1,2,3)
 * floating point number
 * text
@@ -49,10 +52,15 @@ Each filter works independently, BUT when multiple filters applied they narrow d
 For example, if in "t-shirts" category you mark "gray" and "cotton", only gray cotton t-shirts will be shown.
 
 When multiple options are selected in one filter, the search will be widened (that is the output will satisfy any of the options: option_1 OR option_2 OR... option_n).
-For example, if in "color" category you mark "gray" and "black", gray and black t-shirts will be shown.
+For example, if in "color" category you mark "gray" and "black", gray t-shirts and black t-shirts will be shown.
 
 
-NOT IMPLEMENTED (but we encourage you!)
+### NOT IMPLEMENTED FEATURES (but we encourage you!)
+
 When multiple options are selected in one filter, the search MAY be narrowed, that is the output would satisfy all of the options: option_1 AND option_2 AND... option_n)
 For example, if in "color" category you mark "gray" and "black", gray WITH black t-shirts will be shown.
+
+User cart
+
+Custom bundles integration API
 
