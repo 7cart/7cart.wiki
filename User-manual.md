@@ -56,6 +56,9 @@ For example, if in "t-shirts" category you mark "gray" and "cotton", only gray c
 When multiple options are selected in one filter, the search will be widened (that is the output will satisfy any of the options: option_1 OR option_2 OR... option_n).
 For example, if in "color" category you mark "gray" and "black", gray t-shirts and black t-shirts will be shown.
 
+### Sidebare filter counter
+
+........................................
 
 ### NOT IMPLEMENTED FEATURES (but we encourage you!)
 
