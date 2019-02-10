@@ -1,1 +1,1 @@
-If any questions arise, please go to [discussions page](https://github.com/orgs/7cart/teams/developers/discussions).
+If any questions arise, please send an email to zion03@mail.ru, dmytrocx75@gmail.com
