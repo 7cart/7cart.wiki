@@ -1,1 +1,1 @@
-If any questions arise, please contact us in the team chat.
+If any questions arise, please go to [discussions page](https://github.com/orgs/7cart/teams/developers/discussions).
