@@ -47,8 +47,10 @@ A filter may allow to select attribute_value(s) or set a numerical range.
 ![Checkbox filter](https://user-images.githubusercontent.com/3994818/52525662-bf32f000-2cb5-11e9-89e5-cdd6308d2a31.png)
 Checkbox filter is shown for an attribute with predefined values.
 ![Range filter](https://user-images.githubusercontent.com/3994818/52525744-d9210280-2cb6-11e9-8061-acc827f8f069.png)
-Range filter is shown for an attribute with random values of numerical type.
-No filter is shown for an attribute with random values of textual type.
+Range filter is shown only for numbers. The exact case is: an attribute shall be of
+* numerical type
+* accepts random values (non-predefined ones)
+* accepts a single value (not a set of)
 
 Each filter works independently, BUT when multiple filters applied they narrow down the search (that is the output will satisfy all the applied filters: filter_1 AND filter_2 AND... filter_n).
 For example, if in "t-shirts" category you mark "gray" and "cotton", only gray cotton t-shirts will be shown.
@@ -57,6 +59,8 @@ When multiple options are selected in one filter, the search will be widened (th
 For example, if in "color" category you mark "gray" and "black", gray t-shirts and black t-shirts will be shown.
 
 ### Sidebare filter counter
+
+
 
 ........................................
 
