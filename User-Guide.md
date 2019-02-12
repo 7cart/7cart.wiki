@@ -13,7 +13,7 @@ For example, you want to create product item "Mersedes S500" in category "Cars",
 4. create a new attribute "features"
 5. create a new node with name "Mersedes S500", set category to "Cars", set color to "black", and fill "features" with "all wheel drive"
 
-So a node gets an attribute when it is assigned the attribute value.
+So a node gets an attribute when it is assigned the attribute value (that is, it does not pusses empty attributes).
 
 The entities are created in their corresponding menus in the admin page 
 `http://127.0.0.1:8000/admin/`
