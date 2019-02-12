@@ -1,2 +1,0 @@
-You can make a JSONB field value unique across other rows. This is accomplished by adding UNIQUE INDEX. For a table "nodes", JSONB column "attributes" and unique JSONB field 'SKU' adding the index looks like this: 
-`CREATE UNIQUE INDEX sku_index ON nodes ((attributes->>'SKU'));`
