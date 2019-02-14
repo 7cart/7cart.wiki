@@ -54,7 +54,8 @@ For a table "nodes", JSONB column "attributes" and unique JSONB field 'SKU' addi
 ### Indexes for JSONB fields
 
 For a specific key withing jsonb field, you can create generic index:
+
 `CREATE INDEX sku_index ON nodes (((attributes->>'price')::NUMERIC));`
 This index is the fastest.
 
-To index all the keys found in jsonb field, use GIN indexes. See PostgreSQL [docs on jsonb Indexing](https://www.postgresql.org/docs/11/datatype-json.html#JSON-INDEXING) for the explanation.
+To index all the keys found in jsonb field, use GIN indexes. See PostgreSQL [docs on jsonb Indexing](https://www.postgresql.org/docs/11/datatype-json.html#JSON-INDEXING).
