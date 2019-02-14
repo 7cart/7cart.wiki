@@ -53,4 +53,4 @@ For a table "nodes", JSONB column "attributes" and unique JSONB field 'SKU' addi
 
 ### Indexes for JSONB fields
 
-To facilitate fast search by attributes, you can utilize GIN index for attributes field. Check PostgreSQL [documentation on jsonb Indexing](https://www.postgresql.org/docs/11/datatype-json.html#JSON-INDEXING) for in- depth explanation.
+To facilitate fast search by attributes, you can utilize GIN index for attributes field. Check PostgreSQL [docs on jsonb Indexing](https://www.postgresql.org/docs/11/datatype-json.html#JSON-INDEXING) for in- depth explanation.
