@@ -59,3 +59,11 @@ For a specific key withing jsonb field, you can create generic index:
 This index is the fastest.
 
 To index all the keys found in jsonb field, use GIN indexes. See PostgreSQL [page on jsonb Indexing](https://www.postgresql.org/docs/11/datatype-json.html#JSON-INDEXING).
+
+### CRUD on JSONB fields
+
+Will appear soon.
+
+### Performance optimizations
+
+Will appear soon.
