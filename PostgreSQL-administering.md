@@ -43,10 +43,14 @@ To log just INSERT, UPDATE and DELETE requests
 
 If you see a message `server signaled`, you're done.
 
-### Adding constraints to JSONB
+### Adding constraints for JSONB fields
 
 You can make a JSONB field value unique across other rows. This is accomplished by adding UNIQUE INDEX.
 
 For a table "nodes", JSONB column "attributes" and unique JSONB field 'SKU' adding the index looks like this:
  
 `CREATE UNIQUE INDEX sku_index ON nodes ((attributes->>'SKU'));`
+
+### Adding indexes for JSONB fields
+
+.............
