@@ -1,11 +1,11 @@
 7cart is designed for making things like on-line stores. To facilitate this the project operates with 4 core entities:
-* node (read as "product item", e.g. "Mersedes S500", "Military gray t-shirt") is an entity in database that makes up a list of products or whatever for users to view on site;
-* category (e.g. cars, clothing) is a standalone entity in database that nodes reference to as Many-to-Many; 
-* attribute (read as "product feature" or "product characteristic", e.g. "all wheel drive","color") is a standalone entity in database that nodes reference to as Many-to-Many;
-* attribute_value (read as "product characteristic value" or "product metric value", e.g. "gray") is a standalone entity in database that nodes reference to as Many-to-Many, and references attributes as Many-to-One. This is a predefined value of a certain attribute.
+* _node_ (read as "product item", e.g. "Mercedes S500", "Military gray t-shirt") is an entity in database that makes up a list of products or whatever for users to view on site;
+* _category_ (e.g. cars, clothing) is a standalone entity in database that nodes reference to as Many-to-Many; 
+* _attribute_ (read as "product feature" or "product characteristic", e.g. "all wheel drive","color") is a standalone entity in database that nodes reference to as Many-to-Many;
+* _attribute_value_ (read as "product characteristic value" or "product metric value", e.g. "gray") is a standalone entity in database that nodes reference to as Many-to-Many, and references attributes as Many-to-One. This is a predefined value of a certain attribute.
 
 At creation a node is empty and doesn't reference anything, that is, it doesn't have any attributes, categories or attribute values. To add, those shall be created first.
-For example, you want to create product item "Mersedes S500" in category "Cars", of black color and with "all wheel drive" feature. You could achieve it like this:
+For example, you want to create product item "Mercedes S500" in category "Cars", of black color and with "all wheel drive" feature. You could achieve it like this:
 
 1. create a new category "Cars"
 2. create a new attribute "color"
@@ -18,9 +18,15 @@ So a node gets an attribute when it is assigned the attribute value (that is, it
 The entities are created in their corresponding menus in the admin page 
 `http://127.0.0.1:8000/admin/`
 
-An attribute value can be a datum or a reference to a certain attribute_value (predefined value).
-An attribute_value can keep a single value or an array of values.
-/////Attribute predefines a certain way an attribute_value accepts and stores value(s):
+To access front-en navigate to `http://127.0.0.1:4200`
+
+_attribute_ defines data type for node attribute values:
+* number (or integer e.g. -1,0,1,2,3)
+* floating point number
+* text
+
+_attribute_ defines what attribute values a node will be keep: datum or a reference to a certain _attribute_value_ (predefined value). It also defines will a node be keeping a single value for each attribute, or a set of values.
+These two settings merged in one, and give the following options an attribute may be set to:
 * random value (like a text)
 * set of random values
 * predefined value 
@@ -28,16 +34,11 @@ An attribute_value can keep a single value or an array of values.
 
 So if you need to create a gray with black t-shirt, when creating the "color" attribute, set that to accept a **set of** predefined values. Then, at node creation or edition, the "color" input will allow you to select multiple values (colors).
 
-If you need the Mersedes have several unique features, set the "features" attribute to accept a set of **random** values. Then, at node creation or edition, it will be possible to fill in multiple values for the "features" attribute.
-
-Attribute predefines a data type for its attribute_values:
-* number (or integer e.g. -1,0,1,2,3)
-* floating point number
-* text
+If you need the Mercedes have several unique features, set the "features" attribute to accept a set of **random** values. Then, at node creation or edition, it will be possible to fill in multiple values for the "features" attribute.
 
 An attribute can be either active or not. An active attribute may show up in the sidebar filter (e.g. may be filtered by). Other attributes do not show up in the filter, though present in node views.
 
-### Sidebare filter
+### Product filter
 
 7cart has a built in node filtering feature. Filtering is done by node attributes for nodes in a certain category. It means:
 * filters imply search within current category (e.g. if you're in "Cars" category, only cars are filtered)
@@ -58,11 +59,6 @@ For example, if in "t-shirts" category you mark "gray" and "cotton", only gray c
 When multiple options are selected in one filter, the search will be widened (that is the output will satisfy any of the options: option_1 OR option_2 OR... option_n).
 For example, if in "color" category you mark "gray" and "black", gray t-shirts and black t-shirts will be shown.
 
-### Sidebare filter counter
-
-
-
-........................................
 
 ### NOT IMPLEMENTED FEATURES (but we encourage you!)
 
@@ -71,5 +67,5 @@ For example, if in "color" category you mark "gray" and "black", gray WITH black
 
 User cart
 
-Custom bundles integration API
+Custom bundle integration API
 
