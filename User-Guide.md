@@ -45,10 +45,16 @@ An attribute can be either active or not. An active attribute may show up in the
 * filters shown only for those attributes, that are found in nodes of current category (i.e. only filters that may return something. E.g. if "mileage" attribute exists, but non of the cars have specified value for it, user will not see the "mileage" filter)
 
 A filter may allow to select attribute_value(s) or set a numerical range.
-![Checkbox filter](https://user-images.githubusercontent.com/3994818/52525662-bf32f000-2cb5-11e9-89e5-cdd6308d2a31.png)
+
 Checkbox filter is shown for an attribute with predefined values.
+
+![Checkbox filter](https://user-images.githubusercontent.com/3994818/52525662-bf32f000-2cb5-11e9-89e5-cdd6308d2a31.png)
+
+Range filter is shown only for numbers.
+
 ![Range filter](https://user-images.githubusercontent.com/3994818/52525744-d9210280-2cb6-11e9-8061-acc827f8f069.png)
-Range filter is shown only for numbers. The exact case is: an attribute shall be of
+
+ The exact case when it appears is: an attribute is of
 * numerical type
 * accepts random values (non-predefined ones)
 * accepts a single value (not a set of)
