@@ -26,15 +26,15 @@ _attribute_ defines data type for node attribute values:
 * text
 
 _attribute_ defines what attribute values a node will be keep: datum or a reference to a certain _attribute_value_ (predefined value). It also defines will a node be keeping a single value for each attribute, or a set of values.
-These two settings merged in one, and give the following options an attribute may be set to:
+These two settings, merged in one, give the following options an attribute may be set to take:
 * random value (like a text)
 * set of random values
 * predefined value 
 * set of predefined values
 
-So if you need to create a gray with black t-shirt, when creating the "color" attribute, set that to accept a **set of** predefined values. Then, at node creation or edition, the "color" input will allow you to select multiple values (colors).
+So if you need to create a gray with black t-shirt, when creating the "color" attribute, set that to take a **set of** predefined values. Then, at node creation or edition, the "color" input will allow you to select multiple values (colors).
 
-If you need the Mercedes have several unique features, set the "features" attribute to accept a set of **random** values. Then, at node creation or edition, it will be possible to fill in multiple values for the "features" attribute.
+If you need the Mercedes have several unique features, set the "features" attribute to take a set of **random** values. Then, at node creation or edition, it will be possible to fill in multiple values for the "features" attribute.
 
 An attribute can be either active or not. An active attribute may show up in the sidebar filter (e.g. may be filtered by). Other attributes do not show up in the filter, though present in node views.
 
