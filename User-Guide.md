@@ -1,4 +1,5 @@
-7cart is designed for making things like on-line stores. To facilitate this the project operates with 4 core entities:
+7cart is designed for making things like on-line stores. To facilitate this the project uses the concept of nodes that possess or reference categories, attributes and attribute values:
+
 * _node_ (read as "product item", e.g. "Mercedes S500", "Military gray t-shirt") is an entity in database that makes up a list of products or whatever for users to view on site;
 * _category_ (e.g. cars, clothing) is a standalone entity in database that nodes reference to as Many-to-Many; 
 * _attribute_ (read as "product feature" or "product characteristic", e.g. "all wheel drive","color") is a standalone entity in database that nodes reference to as Many-to-Many;
