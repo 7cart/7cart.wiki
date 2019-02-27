@@ -8,7 +8,7 @@
 
 `cd ~/7cart/docker`
 
-`docker-compose up`
+`sudo docker-compose up`
 
 3. In browser navigate to 
 localhost:4200 to see the frotend
