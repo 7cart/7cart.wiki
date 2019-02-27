@@ -7,5 +7,5 @@ Any OS with the Docker software installed will fit.
 
 
 
-[1]:https://docs.docker.com/install/
-[2]:https://docs.docker.com/install/#supported-platforms
+[1]:https://docs.docker.com/install/#supported-platforms
+[2]:https://docs.docker.com/compose/install/
