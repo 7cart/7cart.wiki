@@ -8,4 +8,4 @@ Any OS with the Docker software installed will fit.
 
 
 [1]:https://docs.docker.com/install/#supported-platforms
-[2]:https://docs.docker.com/compose/install/
+[2]:https://docs.docker.com/compose/install/#install-compose
