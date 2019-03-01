@@ -1,9 +1,13 @@
 ### Requirements
-1. Make sure you have docker engine installed. In terminal run the command:
-`docker -v`
-Expected output shall be similar to:
-`Docker version 18.09.0-ce, build 4d60db472b`
-If the command is not found [install docker engine][https://docs.docker.com/install/#supported-platforms].
+1. Check if docker engine is installed. In terminal run the command `docker -v`
+
+The output shall be similar to `Docker version 18.09.0-ce, build 4d60db472b`
+If the command is not found [install docker engine](https://docs.docker.com/install/#supported-platforms).
+
+2. Check if docker-compose is installed. In terminal run the command `docker-compose -v`
+
+The output shall be similar to `docker-compose version 1.23.1`
+If the command is not found [install docker-compose](https://docs.docker.com/compose/install/#install-compose).
 
 ### Installation
 
