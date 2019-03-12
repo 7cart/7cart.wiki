@@ -1,1 +1,1 @@
-If any questions arise, please message to our [facebook page](https://www.facebook.com/7cart/)
+If any questions arise, please message to our [facebook page](https://www.facebook.com/7cart/) or 7cartproject@gmail.com
