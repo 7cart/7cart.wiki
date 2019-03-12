@@ -1,1 +1,1 @@
-If any questions arise, please send an email to zion03@mail.ru, dmytrocx75@gmail.com
+If any questions arise, please message to our [facebook page](https://www.facebook.com/7cart/)
