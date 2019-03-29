@@ -28,18 +28,18 @@ To connect to DB via the command prompt:
 If you see `scart=>` invitation, you're good to go.
 
 ### PostgreSQL logging
-1. Log in to bitnami/postgresql container (see above)
+1. Log in to postgres:11 container (see above)
 
 2. Add logging setting to PostgreSQL config file:
 
 To log ALL the requests
-`echo "log_statement = 'all'" > /opt/bitnami/postgresql/conf/postgresql.conf`
+echo "log_statement = 'all'" > /var/lib/postgresql/data/postgresql.conf
 
 To log just INSERT, UPDATE and DELETE requests
-`echo "log_statement = 'mod'" > /opt/bitnami/postgresql/conf/postgresql.conf`
+`echo "log_statement = 'mod'" > /var/lib/postgresql/data/postgresql.conf
 
 3.Reload configuration files
-` pg_ctl reload -D /opt/bitnami/postgresql/data/`
+` pg_ctl reload -D /var/lib/postgresql/data/`
 
 If you see a message `server signaled`, you're done.
 
